@@ -1,0 +1,9 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.0.1",
+  "apkUrl": "https://URL_DIRECTA_A_SU_NUEVO_APK.apk",
+  "releaseNotes": [
+    "- Primera versión con sistema de actualización automática.",
+    "- Mejoras de estabilidad general."
+  ]
+}
